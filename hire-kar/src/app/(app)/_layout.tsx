@@ -13,7 +13,7 @@ const AppLayout = () => {
 
 
   GoogleSignin.configure({
-    webClientId: "620447701501-tca1u8562k4pj39227nsb6b40srvf4qh.apps.googleusercontent.com"
+    webClientId: "1073840172917-f6fivua830p3mnlq104l4dh5ahvp66rf.apps.googleusercontent.com"
   })
   const timer = setTimeout(() => setShowLoader(false), 2000);
 
@@ -21,12 +21,7 @@ const AppLayout = () => {
 },[])
 
 
-if (loading|| showLoader) {
-      return(
-          <BlobBackground/>
-      )
 
-}
 
   return (
     <Stack screenOptions={{headerShown: false}}>
