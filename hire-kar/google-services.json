@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "620447701501",
+    "project_id": "hunar-setu",
+    "storage_bucket": "hunar-setu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620447701501:android:3a7a75bcf67ca051c3a194",
+        "android_client_info": {
+          "package_name": "com.shawnferns004.hunarsetu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "620447701501-q84ad6jlgdk5ug4vmpfn7svvkoedt0l7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.shawnferns004.hunarsetu",
+            "certificate_hash": "6b8f5edab9ea4e1a58edc3e72a17f22c1b32cfed"
+          }
+        },
+        {
+          "client_id": "620447701501-so24prtjfao5jg151d2nd9so38riafbs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.shawnferns004.hunarsetu",
+            "certificate_hash": "0e7dd41bd0dfc3fe336f0e0441c72afd23b7b112"
+          }
+        },
+        {
+          "client_id": "620447701501-tca1u8562k4pj39227nsb6b40srvf4qh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMWGGios2rdi8aRGxG4DFvbJaKdzy6Vco"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "620447701501-tca1u8562k4pj39227nsb6b40srvf4qh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

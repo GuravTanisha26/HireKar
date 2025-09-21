@@ -1,0 +1,7 @@
+export {default as en} from './en.json'
+export {default as hi} from './hi.json'
+export {default as kn} from './kn.json'
+export {default as ml} from './ml.json'
+export {default as mr} from './mr.json'
+export {default as pj} from './pj.json'
+export {default as tl} from './tl.json'
