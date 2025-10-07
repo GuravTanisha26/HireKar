@@ -12,7 +12,7 @@ const Home = () => {
   const {signOut } = useAuth()
   return (
     <View>
-      <Text>Home</Text>
+      <Text>Tanisha madarchod </Text>
       <Button onPress={signOut}>
         <Typo>Logout</Typo>
       </Button>
